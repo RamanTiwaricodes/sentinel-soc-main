@@ -1,0 +1,8 @@
+Flask>=3.0,<4
+PyYAML>=6.0
+reportlab>=4.0
+python-dotenv>=1.0
+requests>=2.31
+gunicorn>=22.0; sys_platform != "win32"
+# Optional: official Google Gemini SDK for live AI Security Assistant
+# google-genai>=1.0

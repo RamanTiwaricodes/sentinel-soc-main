@@ -1,0 +1,19 @@
+services:
+  sentinel-soc:
+    build: .
+    container_name: sentinel-soc-v2
+    ports:
+      - "127.0.0.1:5050:5050"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      SENTINEL_HOST: "0.0.0.0"
+      SENTINEL_PORT: "5050"
+      SENTINEL_DB: "/app/var/sentinel.db"
+    volumes:
+      - sentinel_data:/app/var
+    restart: unless-stopped
+
+volumes:
+  sentinel_data:

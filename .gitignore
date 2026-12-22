@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Runtime data & SQLite WAL files
+var/
+*.db
+*.db-shm
+*.db-wal
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets never belong in a repository
+.env
+.env.*
+!.env.example
